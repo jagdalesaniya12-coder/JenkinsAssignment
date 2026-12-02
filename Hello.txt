@@ -1,0 +1,3 @@
+Hello from GitHub!
+This is my Jenkins assignment.
+I am learning DevOps.
